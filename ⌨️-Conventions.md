@@ -83,7 +83,33 @@ export default function abc () {}
         	- login
         		- postLogin.ts 
         ```
-        
+- **폴더 구조**
+```
+|public
+	|-images
+	|-icons
+
+|src    
+	|-pages [basic]
+	|-stories [basic]
+	|-styles [basic]
+	|-components
+                        |-common
+                                    |-ex (한 개의 파일이어도 폴더 생성)
+                                                      |-Ex.tsx
+	|-types
+	|-utils
+                   |-dateSort.ts
+                   |-dateSearch.ts (카테고리 별로 구분, 만약 한 개의 카테고리에 중복되는 함수를 작성한다면 다중 export)
+	|-apis
+	|-constants
+```
+- **StoryBook Stoy 경로**
+    - Components/Common/파일 이름~
+- **반응형 CSS 사이즈 기준**
+    - 모바일: 기본
+    - 태블릿: md
+    - 데스크탑: lg
 - **Props Type**
     - type
 - **Image**
