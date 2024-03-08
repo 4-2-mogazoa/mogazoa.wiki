@@ -113,5 +113,5 @@ export default function abc () {}
 - **Props Type**
     - type
 - **Image**
-    - import로 사용하기
-    - 파스칼케이스 ex( `HeartOn`)
+    - Image태그 사용
+    - import 문으로는 상대 경로로만 접근이 가능하여 src="/icons/이미지.svg" 이렇게 사용하기로 함
