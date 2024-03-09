@@ -114,4 +114,4 @@ export default function abc () {}
     - type
 - **Image**
     - Image태그 사용
-    - import 문으로는 상대 경로로만 접근이 가능하여 `const logoIconSrc = '/img/logo.svg'` 이렇게 사용하기로 함
+    - import 문으로는 상대 경로로만 접근이 가능하여 `const logoIconSrc = '/img/logo.svg'` 이렇게 사용
